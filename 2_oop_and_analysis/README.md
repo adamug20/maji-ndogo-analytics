@@ -8,7 +8,7 @@ The deliverable is a Marimo notebook that explores Maji Ndogo’s agricultural d
 
 The analysis identified tea as the top-performing crop based on the number of fields with above-average standard yield.
 
-![Top-performing crop](images/top_performing_crop.png.jpeg)
+![Top-performing crop](images/top_performing_crop.png)
 
 ### Soil fertility analysis
 
